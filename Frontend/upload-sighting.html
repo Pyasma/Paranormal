@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="icon" href="favicon.ico" type="image/x-icon">
+
+        <link href="https://fonts.googleapis.com/css2?family=Creepster&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <div class="navbar">
+            <h1><img src="./images/candle.png" alt="candle"></h1>
+            <ul>
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./sightings.html">Read</a></li>
+                <li><a href="./upload-sighting.html">Upload</a></li>
+            </ul>
+        </div>
+        <div class="hero">
+            <p class="sightings-first">FROM THE OTHER SIDE</p>
+            <p class="Sighting">ADD SIGHTINGS</p>
+            <div class="box">
+                <p class="input-heading">Title</p>
+                <input class="input-box" type="text" placeholder="A Ghostly Encounter">
+                <p class="input-heading">Time/Date</p>
+                <input class="input-box" type="datetime-local" placeholder="">
+                <p class="input-heading">Location</p>
+                <input class="input-box" type="text" placeholder="Delhi, India">
+                <p class="input-heading">Details</p>
+                <textarea class="input-box-description" placeholder="I was trying to sleep when..."></textarea>
+                <button class="submit">SUBMIT</button>
+           </div>
+
+        </div>
+        <div class="foot">
+            <footer>© From The Other Side. All rights reserved.</footer>
+        </div>
+        <script src="./upload-sightings.js" type="module"></script>
+    </body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "name": "from-the-other-side",
+  "version": "1.0.0",
+  "description": "A Platform for sharing ghostly encounters",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Pyasma/Paranormal.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Pyasma/Paranormal/issues"
+  },
+  "homepage": "https://github.com/Pyasma/Paranormal#readme",
+  "dependencies": {
+    "sanitize-html": "^2.17.0"
+  }
+}
