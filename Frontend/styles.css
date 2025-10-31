@@ -197,3 +197,19 @@ body {
     background-color: #ff5757;
     color: #000;
 }
+
+a {
+    color: white;
+
+}
+
+#news-box {
+  width: 300px;
+  background-color: white;
+  color: black;
+  border-radius: 20px;
+  font-family:"Mulish", sans-serif ;
+  padding: 10px 15px;
+  display: inline-block; /* lets it shrink/grow to fit content */
+  white-space: normal;   /* allow wrapping */
+}
